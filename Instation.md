@@ -4,4 +4,4 @@
 bla bla bla
 
 ### Paso 2
-bla bla bla 2
+bla `bla bla pero de codigo`
